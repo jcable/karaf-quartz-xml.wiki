@@ -6,8 +6,8 @@ Ideally this project would use the:
 
 class to send messages. This works fine from the command line. I can't get it to work in karaf for two reasons:
 
-1    I couldn't get any of the quartz classloader options to find the job class from the xml file.
-1    I couldn't get quartz to find the org.apache.activemq.jndi.ActiveMQInitialContextFactory class in karaf
+1. I couldn't get any of the quartz classloader options to find the job class from the xml file.
+1. I couldn't get quartz to find the org.apache.activemq.jndi.ActiveMQInitialContextFactory class in karaf
 
 So ActiveMQJob is a simplified version of SendDestinationMessageJob which knows about the karaf embedded broker and uses ActiveMQ queue names directly instead of fetching them via JNDI.
 
